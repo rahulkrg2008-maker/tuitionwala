@@ -1,0 +1,6 @@
+{
+  "name": "Tuition Wallah",
+  "description": "Professional website and admin control center for Tuition Wallah home tuition coordination service in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
